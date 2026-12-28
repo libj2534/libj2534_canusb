@@ -1,0 +1,29 @@
+libj2534_canusb — a J2534 pass-thru driver for the LAWICEL CANUSB, for Windows and Linux
+Copyright 2026 CMS DriveTech AB, Sweden
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. You may obtain a copy of the
+License in the LICENSE file or at http://www.apache.org/licenses/LICENSE-2.0
+
+windows/ftd2xx.h is NOT covered by that license. It is Copyright © 2001-2021
+Future Technology Devices International Limited and stays under the terms
+stated at the top of that file.
+
+---
+
+This project is an independent implementation produced for interoperability: it
+lets LAWICEL CANUSB hardware work with standard SAE J2534 applications.
+
+"LAWICEL", "CANUSB" and "FTDI" are trademarks of their respective owners. This
+project is NOT affiliated with, authorized by, or endorsed by those owners.
+Those names are used only nominatively, to state which hardware this software
+is compatible with.
+
+No vendor driver binaries are included in this repository. The SAE J2534 API
+definitions are an industry interface specification, not proprietary to any
+single vendor.
+
+THE SOFTWARE INTERACTS WITH VEHICLE CONTROL MODULES. It is provided "AS IS",
+without warranty of any kind. Reading, writing, or reflashing an ECU carries a
+real risk of rendering it inoperable. You are solely responsible for how you
+use it. See the disclaimer in the License.

@@ -120,3 +120,8 @@ calls through the stdcall boundary.
 | `windows/setup.c` | Single-file installer/uninstaller with both DLLs embedded |
 | `windows/libj2534_canusb.def` / `.reg` | DLL exports / manual registry entries |
 | `Makefile` | Builds both platforms |
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE). FTDI's
+`windows/ftd2xx.h` keeps its own terms, stated in the file.
